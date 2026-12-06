@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ad-01",
+    "day": 1,
+    "hook": "Your guest list lives in 7 spreadsheets.",
+    "painPoint": "Every RSVP change means another file, another chat, another mistake.",
+    "solution": "One live guest list your whole team edits in real time.",
+    "freeTrialCta": "Start your free trial",
+    "theme": "emerald",
+    "clipStart": 0
+  },
+  {
+    "id": "ad-02",
+    "day": 2,
+    "hook": "Wedding in 3 weeks. 200 guests. Zero chaos.",
+    "painPoint": "Chasing RSVPs by text is eating your evenings.",
+    "solution": "Send one invite link. Replies land in your dashboard automatically.",
+    "freeTrialCta": "Try it free on your next wedding",
+    "theme": "amber",
+    "clipStart": 3
+  },
+  {
+    "id": "ad-03",
+    "day": 3,
+    "hook": "Stop chasing RSVPs.",
+    "painPoint": "Half your guests don't reply until you call them.",
+    "solution": "Automatic reminders nudge every guest while you watch the count.",
+    "freeTrialCta": "Get your free trial",
+    "theme": "indigo",
+    "clipStart": 6
+  },
+  {
+    "id": "ad-04",
+    "day": 4,
+    "hook": "Running a debut from group chats?",
+    "painPoint": "Details are scattered across Messenger, Viber and sticky notes.",
+    "solution": "One workspace for the guest list, the program and every reply.",
+    "freeTrialCta": "Start free: plan your next debut",
+    "theme": "emerald",
+    "clipStart": 9
+  },
+  {
+    "id": "ad-05",
+    "day": 5,
+    "hook": "6 PM. The client adds 40 guests.",
+    "painPoint": "Last-minute headcount changes break every list you've made.",
+    "solution": "Edit once. Your guest list and counts update everywhere.",
+    "freeTrialCta": "Start your free trial today",
+    "theme": "amber",
+    "clipStart": 12
+  },
+  {
+    "id": "ad-06",
+    "day": 6,
+    "hook": "Your time isn't free. Stop spending it on lists.",
+    "painPoint": "Retyping names, printing sheets, fixing typos: unbilled hours.",
+    "solution": "Digital guest management replaces the manual busywork.",
+    "freeTrialCta": "Claim your free trial",
+    "theme": "indigo",
+    "clipStart": 15
+  },
+  {
+    "id": "ad-07",
+    "day": 7,
+    "hook": "Plus-ones. Allergies. Late replies. Sound familiar?",
+    "painPoint": "Guest details live in your head and three different files.",
+    "solution": "Every guest profile keeps meal notes and plus-ones in one place.",
+    "freeTrialCta": "Try it free this week",
+    "theme": "emerald",
+    "clipStart": 18
+  },
+  {
+    "id": "ad-08",
+    "day": 8,
+    "hook": "The venue just cut capacity. Now what?",
+    "painPoint": "Re-cutting the guest list by hand at midnight.",
+    "solution": "See who's confirmed, pending and declined in one clear view.",
+    "freeTrialCta": "Start free: no more midnight edits",
+    "theme": "amber",
+    "clipStart": 21
+  },
+  {
+    "id": "ad-09",
+    "day": 9,
+    "hook": "Corporate events deserve better than Excel.",
+    "painPoint": "guests_v14_FINAL_v2.xlsx is not a guest strategy.",
+    "solution": "One shared, always-current guest list for your team and client.",
+    "freeTrialCta": "Start your free trial",
+    "theme": "indigo",
+    "clipStart": 24
+  },
+  {
+    "id": "ad-10",
+    "day": 10,
+    "hook": "Christening, birthday, reunion: same stress.",
+    "painPoint": "Every small event still needs a guest list somebody has to chase.",
+    "solution": "Use the same simple workflow for any event, big or small.",
+    "freeTrialCta": "Try it free on any event",
+    "theme": "emerald",
+    "clipStart": 27
+  },
+  {
+    "id": "ad-11",
+    "day": 11,
+    "hook": "“Did you get my invite?” You hear it daily.",
+    "painPoint": "Invites sent from five apps means zero tracking.",
+    "solution": "Send invites from one place and see who has replied.",
+    "freeTrialCta": "Get your free trial",
+    "theme": "amber",
+    "clipStart": 30
+  },
+  {
+    "id": "ad-12",
+    "day": 12,
+    "hook": "Check-in line out the door?",
+    "painPoint": "Paper lists, wrong spellings, guests waiting at the entrance.",
+    "solution": "Search the guest list on your phone and check guests in fast.",
+    "freeTrialCta": "Start free: upgrade your check-in",
+    "theme": "indigo",
+    "clipStart": 33
+  },
+  {
+    "id": "ad-13",
+    "day": 13,
+    "hook": "Take your weekends back from event admin.",
+    "painPoint": "Planning events all week, doing guest admin all weekend.",
+    "solution": "Automate invites, reminders and replies so you don't have to.",
+    "freeTrialCta": "Start your free trial",
+    "theme": "emerald",
+    "clipStart": 36
+  },
+  {
+    "id": "ad-14",
+    "day": 14,
+    "hook": "Your couple asks for the latest headcount. Again.",
+    "painPoint": "You export, clean up and resend the list every single time.",
+    "solution": "Share a live view. Clients see updates without asking you.",
+    "freeTrialCta": "Try it free with your next client",
+    "theme": "amber",
+    "clipStart": 39
+  },
+  {
+    "id": "ad-15",
+    "day": 15,
+    "hook": "Debut guests, dietary needs, and one tired planner.",
+    "painPoint": "Dietary requests hide in long message threads.",
+    "solution": "Capture requests with each reply, right on the guest record.",
+    "freeTrialCta": "Start your free trial",
+    "theme": "indigo",
+    "clipStart": 42
+  },
+  {
+    "id": "ad-16",
+    "day": 16,
+    "hook": "Last-minute changes? Stay calm.",
+    "painPoint": "Cancellations and add-ons arrive hours before the event.",
+    "solution": "Update the list once and your whole team sees it immediately.",
+    "freeTrialCta": "Try it free today",
+    "theme": "emerald",
+    "clipStart": 45
+  },
+  {
+    "id": "ad-17",
+    "day": 17,
+    "hook": "Wedding RSVPs without the nagging.",
+    "painPoint": "Awkward follow-ups strain you and the couple.",
+    "solution": "Gentle automatic reminders do the follow-up for you.",
+    "freeTrialCta": "Start free: plan stress-free",
+    "theme": "amber",
+    "clipStart": 48
+  },
+  {
+    "id": "ad-18",
+    "day": 18,
+    "hook": "Run bigger events without hiring more admin.",
+    "painPoint": "Every extra guest adds more spreadsheet work.",
+    "solution": "Go from 50 to 500 guests with the same simple workflow.",
+    "freeTrialCta": "Claim your free trial",
+    "theme": "indigo",
+    "clipStart": 51
+  },
+  {
+    "id": "ad-19",
+    "day": 19,
+    "hook": "Your client wants everything. Yesterday.",
+    "painPoint": "Fast answers need up-to-date guest data you don't have.",
+    "solution": "Keep every guest answer one tap away.",
+    "freeTrialCta": "Try it free on your next event",
+    "theme": "emerald",
+    "clipStart": 54
+  },
+  {
+    "id": "ad-20",
+    "day": 20,
+    "hook": "Event day shouldn't start with printing.",
+    "painPoint": "Lists change overnight and printouts are already wrong.",
+    "solution": "Open the live guest list on your phone. Always current.",
+    "freeTrialCta": "Start your free trial",
+    "theme": "amber",
+    "clipStart": 57
+  },
+  {
+    "id": "ad-21",
+    "day": 21,
+    "hook": "One planner. Three events this weekend.",
+    "painPoint": "Switching between files means mixing up guest names.",
+    "solution": "Keep every event's guest list separate, organized and searchable.",
+    "freeTrialCta": "Get your free trial",
+    "theme": "indigo",
+    "clipStart": 60
+  },
+  {
+    "id": "ad-22",
+    "day": 22,
+    "hook": "Corporate RSVP: 120 invited, 47 replied.",
+    "painPoint": "Follow-up emails to every non-responder, one by one.",
+    "solution": "See who hasn't replied and remind them in a few clicks.",
+    "freeTrialCta": "Start free: fix your RSVPs",
+    "theme": "emerald",
+    "clipStart": 63
+  },
+  {
+    "id": "ad-23",
+    "day": 23,
+    "hook": "Wedding planners: stop copy-pasting guest names.",
+    "painPoint": "Names get retyped for invites, place cards and check-in.",
+    "solution": "Enter each guest once and reuse the data everywhere.",
+    "freeTrialCta": "Try it free this week",
+    "theme": "amber",
+    "clipStart": 66
+  },
+  {
+    "id": "ad-24",
+    "day": 24,
+    "hook": "Your best event ideas get buried in admin.",
+    "painPoint": "Creative time disappears under list management.",
+    "solution": "Hand the guest logistics to a workflow. Keep the creative work.",
+    "freeTrialCta": "Start your free trial",
+    "theme": "indigo",
+    "clipStart": 69
+  },
+  {
+    "id": "ad-25",
+    "day": 25,
+    "hook": "Debut day. 18 roses. 150 guests. 0 confusion.",
+    "painPoint": "Last-minute program changes reach only half your team.",
+    "solution": "Everyone works from the same up-to-date guest information.",
+    "freeTrialCta": "Try it free for your next debut",
+    "theme": "emerald",
+    "clipStart": 72
+  },
+  {
+    "id": "ad-26",
+    "day": 26,
+    "hook": "Is your team on different versions of the list?",
+    "painPoint": "Two coordinators, two lists, one very unhappy client.",
+    "solution": "A single shared guest list ends the version confusion.",
+    "freeTrialCta": "Start your free trial today",
+    "theme": "amber",
+    "clipStart": 75
+  },
+  {
+    "id": "ad-27",
+    "day": 27,
+    "hook": "What if RSVPs just organized themselves?",
+    "painPoint": "Replies come by text, email, DM and voice message.",
+    "solution": "Guests reply through one link. Everything lands in one list.",
+    "freeTrialCta": "Get your free trial",
+    "theme": "indigo",
+    "clipStart": 78
+  },
+  {
+    "id": "ad-28",
+    "day": 28,
+    "hook": "Stop being the human spreadsheet.",
+    "painPoint": "You're the only one who knows who's coming.",
+    "solution": "Put the answers where your whole team can find them.",
+    "freeTrialCta": "Start free: share the load",
+    "theme": "emerald",
+    "clipStart": 81
+  },
+  {
+    "id": "ad-29",
+    "day": 29,
+    "hook": "Impress clients before the event even starts.",
+    "painPoint": "Messy lists and slow replies don't look professional.",
+    "solution": "Present clean, current guest data in every client update.",
+    "freeTrialCta": "Claim your free trial",
+    "theme": "amber",
+    "clipStart": 84
+  },
+  {
+    "id": "ad-30",
+    "day": 30,
+    "hook": "Make your next event the easy one.",
+    "painPoint": "Every event brings the same guest-list headaches.",
+    "solution": "Invites, RSVPs, changes and check-in in one simple workflow.",
+    "freeTrialCta": "Start your free trial now",
+    "theme": "indigo",
+    "clipStart": 87
+  }
+]
